@@ -1,0 +1,1 @@
+The resourcepack folder contains a pack that was created with https://vanillatweaks.net/picker/resource-packs/. It contains a .txt document with the texture changes listed.
