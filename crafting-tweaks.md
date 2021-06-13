@@ -27,7 +27,7 @@ The following crafting tweaks were taken from https://vanillatweaks.net/picker/c
 - 1 packed ice -> 9 ice
 - 1 blue ice -> 9 packed ice
 - 1 nether wart block -> 9 nether wart
-- Universal dyeing (refer to https://www.youtube.com/watch?v=lfcwKXhjC9Y&t=610s)
+- [Universal dyeing](https://www.youtube.com/watch?v=lfcwKXhjC9Y&t=610s)
 - 1 wool -> 4 string
 
 Additionally I have added some crafting recipes with the help of https://crafting.thedestruc7i0n.ca/:
