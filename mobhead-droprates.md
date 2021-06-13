@@ -51,6 +51,8 @@
 | Rabbit (All other types)         | 26%                  | +5%                       |
 | Ravager                          | 25%                  | +2%                       |
 | Salmon                           | 10%                  | +1%                       |
+| Sheep (jeb_)                     | 10%                  | +5%                       |
+| Sheep (all variants)             | 1.75%                | +0.25                     |
 | Shulker                          | 5%                   | +1%                       |
 | Silverfish                       | 5%                   | +1%                       |
 | Skeleton horse                   | 20%                  | +5%                       |
