@@ -1,0 +1,9 @@
+Datapacks used:
+The following datapacks are from https://vanillatweaks.net/picker/datapacks/ :
+- BIGGER PHANTOMS: This datapack increases the size, damage and health of phantoms over time. The longer the player doesn't sleep, the stronger the phantoms get.
+  
+- MORE MOB HEADS: Every mob in the game has a certain chance to drop it's own head. For the percentages refer to the corresponding documentation.
+
+- PLAYER HEAD DROPS: When a player is killed by another player, they drop their head. 
+
+- UNLOCK ALL RECIPES: All crafting recipes are automatically unlocked when starting the world.
