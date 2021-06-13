@@ -1,6 +1,6 @@
 Datapacks used:
 The following datapacks are from https://vanillatweaks.net/picker/datapacks/ :
-- [BIGGER PHANTOMS](https://www.youtube.com/watch?v=k90RveOYiE0): This datapack increases the size, damage and health of phantoms over time. The longer the player doesn't sleep, the stronger the phantoms get.
+- [BIGGER PHANTOMS](https://www.youtube.com/watch?v=k90RveOYiE0): This datapack increases the size, speed, damage and health of phantoms over time. The longer the player doesn't sleep, the stronger the phantoms get.
   
 - [MORE MOB HEADS](https://www.youtube.com/watch?v=C04fwclOdQo): Every mob in the game has a certain chance to drop it's own head. [Droprates](https://github.com/mangnindonerd/better-vanilla/wiki/mobhead-droprates)
 
