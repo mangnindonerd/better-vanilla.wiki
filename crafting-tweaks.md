@@ -1,3 +1,4 @@
+The following crafting tweaks were taken from https://vanillatweaks.net/picker/crafting-tweaks/:
 - 9 corals -> 1 corresponding coral block
 - 2 basalt + 2 coal -> 4 blackstone
 - 2 polished basalt + 2 coal -> 4 polished blackstone
