@@ -4,4 +4,4 @@ Welcome to the better-vanilla wiki!
 
 [Crafting Tweaks](https://github.com/mangnindonerd/better-vanilla/wiki/crafting-tweaks)
 
-[Resourcepacks](https://github.com/mangnindonerd/better-vanilla/wiki/resourcepacks)
+[Resourcepack](https://github.com/mangnindonerd/better-vanilla/wiki/resource-pack)
